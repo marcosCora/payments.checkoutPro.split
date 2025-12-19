@@ -1,0 +1,26 @@
+[ {
+  "id" : 4,
+  "name" : "Lucía Fernández",
+  "email" : "lucia.fernandez@example.com",
+  "accessToken" : ""
+}, {
+  "id" : 5,
+  "name" : "Pedro Ramírez",
+  "email" : "pedro.ramirez@example.com",
+  "accessToken" : ""
+}, {
+  "id" : 1,
+  "name" : "Juan Pérez",
+  "email" : "juan.perez@example.com",
+  "accessToken" : "APP_USR-5267076895064337-120113-d8f82051fc6e271167155fbd47c2b43d-2514679638"
+}, {
+  "id" : 2,
+  "name" : "Marcos Corasaniti",
+  "email" : "marcos.cora@example.com",
+  "accessToken" : "APP_USR-2198351556934267-121715-dba9616b047819fc91093667729642c9-372153035"
+}, {
+  "id" : 3,
+  "name" : "Andre Tieftrunk",
+  "email" : "andre.t@example.com",
+  "accessToken" : "APP_USR-2198351556934267-121716-e10eb444fafdffb0fa37f718c45de3ff-194369628"
+} ]
